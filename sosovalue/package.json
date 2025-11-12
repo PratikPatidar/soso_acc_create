@@ -1,0 +1,28 @@
+{
+  "name": "soso-acc-create",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SoSoValue Account Creator",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "axios-cookiejar-support": "^6.0.4",
+    "https-proxy-agent": "^7.0.6",
+    "imap-simple": "^5.1.0",
+    "mailparser": "^3.9.0",
+    "node-imap": "^0.9.6",
+    "playwright": "^1.56.1",
+    "socks-proxy-agent": "^8.0.2",
+    "tough-cookie": "^5.1.2"
+  },
+  "keywords": [
+    "automation",
+    "account-creation"
+  ],
+  "author": "Pratik",
+  "license": "ISC"
+}
